@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LoaderHandbookProject.API/LoaderHandbookProject.API.csproj" />
+  <Project Path="LoaderHandbookProject.Application/LoaderHandbookProject.Application.csproj" />
+  <Project Path="LoaderHandbookProject.Domain/LoaderHandbookProject.Domain.csproj" />
+  <Project Path="LoaderHandbookProject.Infrastructure/LoaderHandbookProject.Infrastructure.csproj" />
+</Solution>
